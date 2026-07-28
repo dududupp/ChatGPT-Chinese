@@ -323,13 +323,6 @@ ChatGPT工具和资料汇总学习，持续更新......
 [//]: # (【🪜】一元机场（https://xn--4gq62f52gdss.com/#/register?code=7xnKddGH）)
 
 
-## 交流共享
-群满加我微信ID:chatgptplus2023（备注github-ChatGPT)
-
-创作不易，多少是一份心意，感谢老板随意赏~  
-
-<img src="Picture/vip打赏.jpeg" width="20%" height="20%" />
-
 # ⚠️声明
 以上资料来自网络整理，供大家学习参考，如有侵权，麻烦联系我删除！  
 
